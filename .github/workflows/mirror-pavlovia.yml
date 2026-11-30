@@ -1,0 +1,12 @@
+name: Mirror to Pavlovia
+on:
+  push:
+    branches: [main]
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: git push https://oauth2:${{ secrets.PAVLOVIA_TOKEN }}@gitlab.pavlovia.org/garicgymro/bridging_software.git HEAD:main
