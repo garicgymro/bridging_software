@@ -9,4 +9,4 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - run: git push https://oauth2:${{ secrets.PAVLOVIA_TOKEN }}@gitlab.pavlovia.org/garicgymro/bridging_software.git HEAD:main
+      - run: git push https://oauth2:${{ secrets.PAVLOVIA_TOKEN }}@https://gitlab.pavlovia.org/GarethRoberts/bridging_software.git HEAD:main
