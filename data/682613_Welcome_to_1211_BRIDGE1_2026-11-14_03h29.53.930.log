@@ -1,0 +1,367 @@
+23.5680 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+23.5696 	INFO 	Loaded monitor calibration from ['2026_05_14 15:56']
+24.5065 	INFO 	Using renderer 'Apple M4' for graphics
+24.5065 	INFO 	OpenGL version supported by driver is 2..
+24.6303 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x1762443d0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x176244370>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([1, 1, 1]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x176e07bb0>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(335.0), np.float64(178.0)], screen=0, size=array([1600, 1200]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=True, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+24.6303 	EXP 	window1: backgroundImage = ''
+24.6303 	EXP 	window1: backgroundFit = 'none'
+24.6758 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.6921 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.7083 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.7246 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.7410 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.7567 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.7729 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.7892 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.8052 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.8209 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.8373 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.8536 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.8698 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.8861 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.9022 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.9186 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.9350 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.9509 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.9668 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.9835 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+24.9994 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.0006 	DEBUG 	Uploading Texture Font fontname to graphics card
+25.0072 	DEBUG 	Upload of Texture Font fontname complete
+25.0302 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.0465 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.0625 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.0628 	DEBUG 	Uploading Texture Font fontname to graphics card
+25.0665 	DEBUG 	Upload of Texture Font fontname complete
+25.0686 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+25.0686 	EXP 	window1: recordFrameIntervals = False
+25.3313 	EXP 	window1: recordFrameIntervals = True
+26.9981 	EXP 	window1: recordFrameIntervals = False
+26.9991 	EXP 	Screen (0) actual frame rate measured at 59.80Hz
+27.0213 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+27.0373 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+27.0537 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+27.0702 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+27.0864 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+27.1026 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+27.1181 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+27.1341 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+27.1503 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+27.1667 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+27.1672 	DEBUG 	Uploading Texture Font fontname to graphics card
+27.1712 	DEBUG 	Upload of Texture Font fontname complete
+33.0918 	INFO 	keyboard.Keyboard is using ptb backend.
+33.0919 	EXP 	Welcome_to_1211_BRIDGE1: status = STARTED
+33.2863 	EXP 	Created prewelcome_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.032), italic=False, languageStyle='LTR', name='prewelcome_text', opacity=1, ori=0.0, pos=array([0.  , 0.02]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.25)
+33.2959 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.2967 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.2973 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.2980 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.2985 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.2991 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.2996 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.2999 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.3048 	DEBUG 	Upload of Texture Font fontname complete
+33.3109 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.3116 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.3122 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.3126 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.3131 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.3137 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.3143 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.3147 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.3149 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.3181 	DEBUG 	Upload of Texture Font fontname complete
+33.3332 	EXP 	Created welcome_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.032), italic=False, languageStyle='LTR', name='welcome_text', opacity=1, ori=0.0, pos=array([0.  , 0.02]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.25)
+33.3595 	EXP 	Created welcome_text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.032), italic=False, languageStyle='LTR', name='welcome_text_2', opacity=1, ori=0.0, pos=array([0.  , 0.02]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.25)
+33.3802 	EXP 	Created instructions_text_p1_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.032), italic=False, languageStyle='LTR', name='instructions_text_p1_2', opacity=1, ori=0.0, pos=array([0.  , 0.02]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.25)
+33.3847 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.3854 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.3856 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.3891 	DEBUG 	Upload of Texture Font fontname complete
+33.5186 	EXP 	Created vocab_teaching_image = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='vocab_teaching_image', opacity=1, ori=0.0, pos=array([0. , 0.1]), size=array([1.  , 0.65]), texRes=128.0, units='height', win=Window(...))
+33.5199 	EXP 	Created vocab_teaching_word = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.075, italic=False, languageStyle='LTR', name='vocab_teaching_word', opacity=1, ori=0.0, pos=array([ 0.  , -0.32]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+33.5274 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5282 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5289 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5296 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5297 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.5343 	DEBUG 	Upload of Texture Font fontname complete
+33.5399 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5407 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5415 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5419 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5423 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5431 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5437 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5441 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5443 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.5475 	DEBUG 	Upload of Texture Font fontname complete
+33.5550 	EXP 	Created vocab_quiz_image = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='vocab_quiz_image', opacity=1, ori=0.0, pos=array([0.  , 0.22]), size=array([0.65, 0.43]), texRes=128.0, units='height', win=Window(...))
+33.5622 	EXP 	Created vocab_quiz_prompt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='vocab_quiz_prompt', opacity=1, ori=0.0, pos=array([ 0.  , -0.03]), rgb=UNKNOWN, text='Which word matches this picture?', units='height', win=Window(...), wrapWidth=1)
+33.5692 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5699 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5704 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5710 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5716 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5720 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5726 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5728 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.5772 	DEBUG 	Upload of Texture Font fontname complete
+33.5826 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5833 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5837 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5841 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5847 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5853 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5857 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5859 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.5890 	DEBUG 	Upload of Texture Font fontname complete
+33.5942 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5948 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5954 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.5956 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.5986 	DEBUG 	Upload of Texture Font fontname complete
+33.6082 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.6088 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.6090 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.6120 	DEBUG 	Upload of Texture Font fontname complete
+33.6214 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.6216 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.6247 	DEBUG 	Upload of Texture Font fontname complete
+33.6344 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.6346 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.6376 	DEBUG 	Upload of Texture Font fontname complete
+33.6469 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.6471 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.6501 	DEBUG 	Upload of Texture Font fontname complete
+33.6567 	EXP 	Created vocab_quiz_feedback = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.035, italic=False, languageStyle='LTR', name='vocab_quiz_feedback', opacity=1, ori=0.0, pos=array([ 0.  , -0.43]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+33.6743 	EXP 	Created instructions_text_p1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.032), italic=False, languageStyle='LTR', name='instructions_text_p1', opacity=1, ori=0.0, pos=array([0.  , 0.02]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.25)
+33.6869 	EXP 	Created fixation = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.065), italic=False, languageStyle='LTR', name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='height', win=Window(...), wrapWidth=1)
+33.7361 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+33.7370 	EXP 	Created sentence_passive_p1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.034, italic=False, languageStyle='LTR', name='sentence_passive_p1', opacity=1, ori=0.0, pos=array([ 0.  , -0.23]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1.3)
+33.7470 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+33.7556 	EXP 	Created choose_prompt_p1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='choose_prompt_p1', opacity=1, ori=0.0, pos=array([ 0. , -0.1]), rgb=UNKNOWN, text='Which sentence describes the animation?', units='height', win=Window(...), wrapWidth=1)
+33.7737 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+33.7773 	EXP 	Created match_prompt_p1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='match_prompt_p1', opacity=1, ori=0.0, pos=array([ 0.  , -0.08]), rgb=UNKNOWN, text='Does this sentence describe the animation?', units='height', win=Window(...), wrapWidth=1)
+33.7779 	EXP 	Created sentence_match_p1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.035, italic=False, languageStyle='LTR', name='sentence_match_p1', opacity=1, ori=0.0, pos=array([ 0.  , -0.23]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+33.7829 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.7837 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.7839 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.7878 	DEBUG 	Upload of Texture Font fontname complete
+33.7988 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.7990 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.8022 	DEBUG 	Upload of Texture Font fontname complete
+33.8089 	EXP 	Created feedback_message = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.07, italic=False, languageStyle='LTR', name='feedback_message', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+33.8120 	EXP 	Created fixation = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.065), italic=False, languageStyle='LTR', name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='height', win=Window(...), wrapWidth=1)
+33.8125 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+33.8131 	EXP 	Created sentence_passive_p2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.034, italic=False, languageStyle='LTR', name='sentence_passive_p2', opacity=1, ori=0.0, pos=array([ 0.  , -0.23]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1.3)
+33.8227 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+33.8255 	EXP 	Created choose_prompt_p2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='choose_prompt_p2', opacity=1, ori=0.0, pos=array([ 0. , -0.1]), rgb=UNKNOWN, text='Which sentence describes the animation?', units='height', win=Window(...), wrapWidth=1)
+33.8435 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+33.8462 	EXP 	Created match_prompt_p2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='match_prompt_p2', opacity=1, ori=0.0, pos=array([ 0.  , -0.08]), rgb=UNKNOWN, text='Does this sentence describe the animation?', units='height', win=Window(...), wrapWidth=1)
+33.8469 	EXP 	Created sentence_match_p2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.035, italic=False, languageStyle='LTR', name='sentence_match_p2', opacity=1, ori=0.0, pos=array([ 0.  , -0.23]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+33.8651 	EXP 	Created feedback_message = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.07, italic=False, languageStyle='LTR', name='feedback_message', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+33.8805 	EXP 	Created instructions_text_p3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.032), italic=False, languageStyle='LTR', name='instructions_text_p3', opacity=1, ori=0.0, pos=array([0.  , 0.02]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.25)
+33.8922 	EXP 	Created fixation_p3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.065), italic=False, languageStyle='LTR', name='fixation_p3', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='height', win=Window(...), wrapWidth=1)
+33.8925 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+33.9002 	EXP 	Created match_prompt_p3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='match_prompt_p3', opacity=1, ori=0.0, pos=array([ 0.  , -0.08]), rgb=UNKNOWN, text='Does this sentence describe the animation?', units='height', win=Window(...), wrapWidth=1)
+33.9009 	EXP 	Created sentence_match_p3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.035, italic=False, languageStyle='LTR', name='sentence_match_p3', opacity=1, ori=0.0, pos=array([ 0.  , -0.23]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+33.9201 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+33.9253 	EXP 	Created build_prompt_test_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='build_prompt_test_text', opacity=1.0, ori=0.0, pos=array([ 0.   , -0.065]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.3)
+33.9260 	EXP 	Created built_sentence_test = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.035, italic=False, languageStyle='LTR', name='built_sentence_test', opacity=1, ori=0.0, pos=array([ 0.    , -0.0115]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1.35)
+33.9318 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9324 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9329 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9334 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9339 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9344 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9349 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9350 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.9399 	DEBUG 	Upload of Texture Font fontname complete
+33.9451 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9457 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9461 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9466 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9471 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9475 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9480 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9481 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.9512 	DEBUG 	Upload of Texture Font fontname complete
+33.9577 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9582 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9587 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9589 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.9620 	DEBUG 	Upload of Texture Font fontname complete
+33.9808 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9814 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9815 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.9846 	DEBUG 	Upload of Texture Font fontname complete
+33.9942 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9947 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+33.9949 	DEBUG 	Uploading Texture Font fontname to graphics card
+33.9979 	DEBUG 	Upload of Texture Font fontname complete
+34.0166 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.0171 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.0173 	DEBUG 	Uploading Texture Font fontname to graphics card
+34.0203 	DEBUG 	Upload of Texture Font fontname complete
+34.0751 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.0752 	DEBUG 	Uploading Texture Font fontname to graphics card
+34.0785 	DEBUG 	Upload of Texture Font fontname complete
+34.0902 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.0908 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.0914 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.0919 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.0921 	DEBUG 	Uploading Texture Font fontname to graphics card
+34.0970 	DEBUG 	Upload of Texture Font fontname complete
+34.1023 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1029 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1036 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1041 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1045 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1050 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1055 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1061 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1065 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1067 	DEBUG 	Uploading Texture Font fontname to graphics card
+34.1106 	DEBUG 	Upload of Texture Font fontname complete
+34.1157 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1162 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1168 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1170 	DEBUG 	Uploading Texture Font fontname to graphics card
+34.1200 	DEBUG 	Upload of Texture Font fontname complete
+34.1297 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1302 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1309 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1316 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1321 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1326 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+34.1328 	DEBUG 	Uploading Texture Font fontname to graphics card
+34.1359 	DEBUG 	Upload of Texture Font fontname complete
+34.1426 	EXP 	Created build_warningmessage_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([ 0.09019608, -1.        , -1.        ]), colorSpace='rgb', contrast=1.0, depth=-20.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.024, italic=False, languageStyle='LTR', name='build_warningmessage_text', opacity=1, ori=0.0, pos=array([ 0.   , -0.475]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+0.0226 	EXP 	mp4_passive_p1: autoLog = True
+0.0226 	EXP 	mp4_choose_p1: autoLog = True
+0.0226 	EXP 	mp4_match_p1: autoLog = True
+0.0226 	EXP 	mp4_passive_p2: autoLog = True
+0.0226 	EXP 	mp4_choose_p2: autoLog = True
+0.0226 	EXP 	mp4_match_p2: autoLog = True
+0.0226 	EXP 	mp4_match_p3: autoLog = True
+0.0226 	EXP 	mp4_build_test: autoLog = True
+0.0722 	EXP 	prewelcome_text: autoDraw = True
+4.4269 	DATA 	Mouse: Left button down, pos=(432,64)
+4.4552 	EXP 	prewelcome_text: autoDraw = False
+4.4552 	EXP 	welcome_text: autoDraw = True
+4.4929 	DATA 	Mouse:  Left button up, pos=(432,64)
+7.8437 	DATA 	Mouse: Left button down, pos=(407,85)
+7.8721 	EXP 	welcome_text: autoDraw = False
+7.8721 	EXP 	welcome_text_2: autoDraw = True
+7.9104 	DATA 	Mouse:  Left button up, pos=(407,85)
+11.7269 	DATA 	Mouse: Left button down, pos=(407,85)
+11.7552 	EXP 	welcome_text_2: autoDraw = False
+11.7552 	EXP 	instructions_text_p1_2: autoDraw = True
+11.7930 	DATA 	Mouse:  Left button up, pos=(407,85)
+15.0938 	DATA 	Mouse: Left button down, pos=(428,93)
+15.1205 	DEBUG 	Read excel file with openpyxl: VocabTeach_conditions.xlsx
+15.1207 	EXP 	Imported VocabTeach_conditions.xlsx as conditions, 4 conditions, 2 params
+15.1215 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'Word': 'spickle', 'Picture': 'spiky_colourless', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+15.2529 	DATA 	Mouse:  Left button up, pos=(428,93)
+15.3388 	EXP 	instructions_text_p1_2: autoDraw = False
+15.3388 	EXP 	vocab_teaching_image: image = 'vocab_spiky_colourless.png'
+15.3388 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+15.3388 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+15.3388 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+15.3388 	EXP 	vocab_teaching_word: text = 'spickle'
+15.3388 	EXP 	vocab_teaching_image: autoDraw = True
+15.3388 	EXP 	vocab_teaching_word: autoDraw = True
+16.9430 	DATA 	Mouse: Left button down, pos=(665,53)
+16.9596 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'Word': 'smoodle', 'Picture': 'smooth_colourless', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+16.9887 	EXP 	vocab_teaching_image: autoDraw = False
+16.9887 	EXP 	vocab_teaching_word: autoDraw = False
+16.9887 	EXP 	vocab_teaching_image: image = 'vocab_smooth_colourless.png'
+16.9887 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+16.9887 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+16.9887 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+16.9887 	EXP 	vocab_teaching_word: text = 'smoodle'
+16.9887 	EXP 	vocab_teaching_image: autoDraw = True
+16.9887 	EXP 	vocab_teaching_word: autoDraw = True
+17.0090 	DATA 	Mouse:  Left button up, pos=(665,52)
+18.3930 	DATA 	Mouse: Left button down, pos=(693,44)
+18.4073 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'Word': 'purpun', 'Picture': 'purple', 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+18.4255 	EXP 	vocab_teaching_image: autoDraw = False
+18.4255 	EXP 	vocab_teaching_word: autoDraw = False
+18.4255 	EXP 	vocab_teaching_image: image = 'vocab_purple.png'
+18.4255 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+18.4255 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+18.4255 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+18.4255 	EXP 	vocab_teaching_word: text = 'purpun'
+18.4255 	EXP 	vocab_teaching_image: autoDraw = True
+18.4255 	EXP 	vocab_teaching_word: autoDraw = True
+18.4594 	DATA 	Mouse:  Left button up, pos=(693,44)
+19.7264 	DATA 	Mouse: Left button down, pos=(693,44)
+19.7405 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'Word': 'oran', 'Picture': 'orange', 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+19.7549 	EXP 	vocab_teaching_image: autoDraw = False
+19.7549 	EXP 	vocab_teaching_word: autoDraw = False
+19.7549 	EXP 	vocab_teaching_image: image = 'vocab_orange.png'
+19.7549 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+19.7549 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+19.7549 	EXP 	vocab_teaching_word: height = np.float64(0.075)
+19.7549 	EXP 	vocab_teaching_word: text = 'oran'
+19.7549 	EXP 	vocab_teaching_image: autoDraw = True
+19.7549 	EXP 	vocab_teaching_word: autoDraw = True
+19.7927 	DATA 	Mouse:  Left button up, pos=(693,44)
+21.0275 	DATA 	Mouse: Left button down, pos=(693,44)
+21.0452 	DEBUG 	Read excel file with openpyxl: VocabTeach_conditions.xlsx
+21.0455 	EXP 	Imported VocabTeach_conditions.xlsx as conditions, 4 conditions, 2 params
+21.0468 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'Word': 'spickle', 'Picture': 'spiky_colourless', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+21.0886 	EXP 	vocab_teaching_image: autoDraw = False
+21.0886 	EXP 	vocab_teaching_word: autoDraw = False
+21.0886 	EXP 	vocab_quiz_image: image = 'vocab_spiky_colourless.png'
+21.0886 	EXP 	vocab_quiz_image: autoDraw = True
+21.0886 	EXP 	vocab_quiz_prompt: autoDraw = True
+21.0886 	EXP 	vocab_quiz_feedback: autoDraw = True
+21.0886 	EXP 	vocab_quiz_feedback: height = np.float64(0.035)
+21.0886 	EXP 	vocab_quiz_feedback: height = np.float64(0.035)
+21.0886 	EXP 	vocab_quiz_feedback: height = np.float64(0.035)
+21.0886 	EXP 	vocab_quiz_feedback: text = ''
+21.0936 	DATA 	Mouse:  Left button up, pos=(693,44)
+22.8592 	DATA 	Mouse: Left button down, pos=(329,200)
+22.9266 	DATA 	Mouse:  Left button up, pos=(329,200)
+23.4750 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'Word': 'oran', 'Picture': 'orange', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+23.5052 	EXP 	vocab_quiz_image: autoDraw = False
+23.5052 	EXP 	vocab_quiz_prompt: autoDraw = False
+23.5052 	EXP 	vocab_quiz_feedback: autoDraw = False
+23.5052 	EXP 	vocab_quiz_image: image = 'vocab_orange.png'
+23.5052 	EXP 	vocab_quiz_image: autoDraw = True
+23.5052 	EXP 	vocab_quiz_prompt: autoDraw = True
+23.5052 	EXP 	vocab_quiz_feedback: autoDraw = True
+26.7927 	DATA 	Mouse: Left button down, pos=(309,113)
+26.8590 	DATA 	Mouse:  Left button up, pos=(309,113)
+27.4079 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'Word': 'smoodle', 'Picture': 'smooth_colourless', 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+27.4385 	EXP 	vocab_quiz_image: autoDraw = False
+27.4385 	EXP 	vocab_quiz_prompt: autoDraw = False
+27.4385 	EXP 	vocab_quiz_feedback: autoDraw = False
+27.4385 	EXP 	vocab_quiz_image: image = 'vocab_smooth_colourless.png'
+27.4385 	EXP 	vocab_quiz_image: autoDraw = True
+27.4385 	EXP 	vocab_quiz_prompt: autoDraw = True
+27.4385 	EXP 	vocab_quiz_feedback: autoDraw = True
+28.7441 	DATA 	Mouse: Left button down, pos=(496,197)
+28.8275 	DATA 	Mouse:  Left button up, pos=(496,197)
+29.3580 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'Word': 'purpun', 'Picture': 'purple', 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+29.3887 	EXP 	vocab_quiz_image: autoDraw = False
+29.3887 	EXP 	vocab_quiz_prompt: autoDraw = False
+29.3887 	EXP 	vocab_quiz_feedback: autoDraw = False
+29.3887 	EXP 	vocab_quiz_image: image = 'vocab_purple.png'
+29.3887 	EXP 	vocab_quiz_image: autoDraw = True
+29.3887 	EXP 	vocab_quiz_prompt: autoDraw = True
+29.3887 	EXP 	vocab_quiz_feedback: autoDraw = True
+31.0928 	DATA 	Mouse: Left button down, pos=(171,117)
+31.1431 	DATA 	Mouse:  Left button up, pos=(171,117)
+31.7220 	EXP 	vocab_quiz_image: autoDraw = False
+31.7220 	EXP 	vocab_quiz_prompt: autoDraw = False
+31.7220 	EXP 	vocab_quiz_feedback: autoDraw = False
+31.7220 	EXP 	instructions_text_p1: autoDraw = True
+37.4269 	DATA 	Mouse: Left button down, pos=(398,76)
+37.4646 	DEBUG 	Saving data for Welcome_to_1211_BRIDGE1 ExperimentHandler
+37.4676 	INFO 	saved data to /Users/user/Desktop/12_BRIDGE1_11/data/682613_Welcome_to_1211_BRIDGE1_2026-11-14_03h29.53.930.psydat
+37.4704 	INFO 	saved data to '/Users/user/Desktop/12_BRIDGE1_11/data/682613_Welcome_to_1211_BRIDGE1_2026-11-14_03h29.53.930.csv'
+37.4749 	INFO 	Stopping keyboard key buffers.
