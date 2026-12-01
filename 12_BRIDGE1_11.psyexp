@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" ?>
-<PsychoPy2experiment encoding="utf-8" version="2026.1.3">
+<PsychoPy2experiment encoding="utf-8" version="2026.2.5">
   <Settings>
     <Param val="ptb" valType="str" updates="None" name="Audio lib"/>
     <Param val="" valType="str" updates="None" name="Completed URL"/>
@@ -7,7 +7,7 @@
     <Param val="u'data/%s_%s_%s' % (expInfo['participant'], expName, expInfo['date'])" valType="code" updates="None" name="Data filename"/>
     <Param val="True" valType="bool" updates="None" name="Enable Escape"/>
     <Param val="Thank you for your patience." valType="str" updates="None" name="End Message"/>
-    <Param val="{'participant|hid': 'f&quot;{randint(0, 999999):06.0f}&quot;', 'session|hid': '001'}" valType="code" updates="None" name="Experiment info"/>
+    <Param val="{'participant\\|hid': 'f&quot;{randint(0, 999999):06.0f}&quot;', 'session\\|hid': '001'}" valType="code" updates="None" name="Experiment info"/>
     <Param val="True" valType="bool" updates="None" name="Force stereo"/>
     <Param val="True" valType="bool" updates="None" name="Full-screen window"/>
     <Param val="" valType="str" updates="None" name="HTML path"/>
@@ -3280,34 +3280,6 @@
         <Param val="vocab_quiz_logic" valType="code" updates="None" name="name"/>
       </CodeComponent>
     </Routine>
-    <PavloviaSurveyRoutine name="debrief_survey">
-      <Param name="disabled" updates="None" val="False" valType="bool"/>
-      <Param name="name" updates="None" val="debrief_survey" valType="code"/>
-      <Param name="surveyId" updates="None" val="" valType="str"/>
-      <Param name="surveyJson" updates="None" val="" valType="str"/>
-      <Param name="surveyType" updates="None" val="json" valType="code"/>
-    </PavloviaSurveyRoutine>
-    <PavloviaSurveyRoutine name="PIS_survey">
-      <Param name="disabled" updates="None" val="False" valType="bool"/>
-      <Param name="name" updates="None" val="PIS_survey" valType="code"/>
-      <Param name="surveyId" updates="None" val="" valType="str"/>
-      <Param name="surveyJson" updates="None" val="survey_0f1c2478-3c09-413b-b94e-1be1b2b5bbe2.json" valType="str"/>
-      <Param name="surveyType" updates="None" val="json" valType="code"/>
-    </PavloviaSurveyRoutine>
-    <PavloviaSurveyRoutine name="socialQs">
-      <Param name="disabled" updates="None" val="False" valType="bool"/>
-      <Param name="name" updates="None" val="socialQs" valType="code"/>
-      <Param name="surveyId" updates="None" val="" valType="str"/>
-      <Param name="surveyJson" updates="None" val="survey_f7291667-0c2a-430c-905c-2b66c8edc1df.json" valType="str"/>
-      <Param name="surveyType" updates="None" val="json" valType="code"/>
-    </PavloviaSurveyRoutine>
-    <PavloviaSurveyRoutine name="debrief">
-      <Param name="disabled" updates="None" val="False" valType="bool"/>
-      <Param name="name" updates="None" val="debrief" valType="code"/>
-      <Param name="surveyId" updates="None" val="" valType="str"/>
-      <Param name="surveyJson" updates="None" val="survey_b5ab1e52-46c4-40a0-ac3e-c74d34b65587.json" valType="str"/>
-      <Param name="surveyType" updates="None" val="json" valType="code"/>
-    </PavloviaSurveyRoutine>
     <Routine name="p3_fix_cross">
       <RoutineSettingsComponent name="p3_fix_cross" plugin="None">
         <Param val="none" valType="str" updates="None" name="backgroundFit"/>
@@ -3415,6 +3387,34 @@
         <Param val="" valType="num" updates="constant" name="wrapWidth"/>
       </TextComponent>
     </Routine>
+    <PavloviaSurveyRoutine name="debrief_survey">
+      <Param name="disabled" updates="None" val="False" valType="bool"/>
+      <Param name="name" updates="None" val="debrief_survey" valType="code"/>
+      <Param name="surveyId" updates="None" val="" valType="str"/>
+      <Param name="surveyJson" updates="None" val="" valType="str"/>
+      <Param name="surveyType" updates="None" val="json" valType="code"/>
+    </PavloviaSurveyRoutine>
+    <PavloviaSurveyRoutine name="PIS_survey">
+      <Param name="disabled" updates="None" val="False" valType="bool"/>
+      <Param name="name" updates="None" val="PIS_survey" valType="code"/>
+      <Param name="surveyId" updates="None" val="" valType="str"/>
+      <Param name="surveyJson" updates="None" val="survey_0f1c2478-3c09-413b-b94e-1be1b2b5bbe2.json" valType="str"/>
+      <Param name="surveyType" updates="None" val="json" valType="code"/>
+    </PavloviaSurveyRoutine>
+    <PavloviaSurveyRoutine name="socialQs">
+      <Param name="disabled" updates="None" val="False" valType="bool"/>
+      <Param name="name" updates="None" val="socialQs" valType="code"/>
+      <Param name="surveyId" updates="None" val="" valType="str"/>
+      <Param name="surveyJson" updates="None" val="survey_f7291667-0c2a-430c-905c-2b66c8edc1df.json" valType="str"/>
+      <Param name="surveyType" updates="None" val="json" valType="code"/>
+    </PavloviaSurveyRoutine>
+    <PavloviaSurveyRoutine name="debrief">
+      <Param name="disabled" updates="None" val="False" valType="bool"/>
+      <Param name="name" updates="None" val="debrief" valType="code"/>
+      <Param name="surveyId" updates="None" val="" valType="str"/>
+      <Param name="surveyJson" updates="None" val="survey_b5ab1e52-46c4-40a0-ac3e-c74d34b65587.json" valType="str"/>
+      <Param name="surveyType" updates="None" val="json" valType="code"/>
+    </PavloviaSurveyRoutine>
   </Routines>
   <Flow>
     <Routine name="prewelcome"/>

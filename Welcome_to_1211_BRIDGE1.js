@@ -1,4 +1,4 @@
-﻿/******************************** 
+/******************************** 
  * Welcome_To_1211_Bridge1 *
  ********************************/
 
@@ -14,8 +14,8 @@ const { round } = util;
 // store info about the experiment session:
 let expName = 'Welcome_to_1211_BRIDGE1';  // from the Builder filename that created this script
 let expInfo = {
-    'participant|hid': `${util.pad(Number.parseFloat(util.randint(0, 999999)).toFixed(0), 6)}`,
-    'session|hid': '001',
+    'participant\|hid': `${util.pad(Number.parseFloat(util.randint(0, 999999)).toFixed(0), 6)}`,
+    'session\|hid': '001',
 };
 let PILOTING = util.getUrlParameters().has('__pilotToken');
 
