@@ -5,7 +5,9 @@
 
 // store info about the experiment session:
 let expName = 'Welcome to the experiment!';  // from the Builder filename that created this script
-let expInfo = {};
+let expInfo = {
+    'participant': '',
+};
 let PILOTING = util.getUrlParameters().has('__pilotToken');
 
 // Start code blocks for 'Before Experiment'
@@ -106,10 +108,10 @@ flowScheduler.add(socialQsRoutineEnd());
 flowScheduler.add(debriefRoutineBegin());
 flowScheduler.add(debriefRoutineEachFrame());
 flowScheduler.add(debriefRoutineEnd());
-flowScheduler.add(quitPsychoJS, 'Thank you for your patience!', true);
+flowScheduler.add(quitPsychoJS, 'Thank you for your patience.', true);
 
 // quit if user presses Cancel in dialog box:
-dialogCancelScheduler.add(quitPsychoJS, 'Thank you for your patience!', false);
+dialogCancelScheduler.add(quitPsychoJS, 'Thank you for your patience.', false);
 
 psychoJS.start({
   expName: expName,
@@ -1229,7 +1231,8 @@ async function updateInfo() {
 
   // add info from the URL:
   util.addInfoFromUrl(expInfo);
-  
+  psychoJS.setRedirectUrls('https://upenn.sona-systems.com/webstudy_credit.aspx?experiment_id=1707&credit_token=5ba8c251926449f5aa5f33e452a2c57d&survey_code=XXXX', '');
+
 
   
   psychoJS.experiment.dataFileName = (("." + "/") + `data/${expInfo["participant"]}_${expName}_${expInfo["date"]}`);

@@ -2,12 +2,12 @@
 <PsychoPy2experiment encoding="utf-8" version="2026.2.5">
   <Settings>
     <Param val="ptb" valType="str" updates="None" name="Audio lib"/>
-    <Param val="" valType="str" updates="None" name="Completed URL"/>
+    <Param val="https://upenn.sona-systems.com/webstudy_credit.aspx?experiment_id=1707&amp;credit_token=5ba8c251926449f5aa5f33e452a2c57d&amp;survey_code=XXXX" valType="str" updates="None" name="Completed URL"/>
     <Param val="auto" valType="str" updates="None" name="Data file delimiter"/>
     <Param val="u'data/%s_%s_%s' % (expInfo['participant'], expName, expInfo['date'])" valType="code" updates="None" name="Data filename"/>
     <Param val="True" valType="bool" updates="None" name="Enable Escape"/>
-    <Param val="Thank you for your patience!" valType="str" updates="None" name="End Message"/>
-    <Param val="{}" valType="code" updates="None" name="Experiment info"/>
+    <Param val="Thank you for your patience." valType="str" updates="None" name="End Message"/>
+    <Param val="{'participant': ''}" valType="code" updates="None" name="Experiment info"/>
     <Param val="True" valType="bool" updates="None" name="Force stereo"/>
     <Param val="True" valType="bool" updates="None" name="Full-screen window"/>
     <Param val="" valType="str" updates="None" name="HTML path"/>
